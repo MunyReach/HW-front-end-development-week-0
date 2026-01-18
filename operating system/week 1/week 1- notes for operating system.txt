@@ -1,0 +1,96 @@
+when making Username for ubuntu, make sure all the letters are lowercase with no special characters
+
+
+
+
+to create a file in Linux (tubuntu), you type 
+
+"touch filename.txt"
+
+
+
+you can list all your files with
+
+"ls"
+
+
+
+to change name or move, you can use
+
+" mv YourOldName.txt NewName.txt"                         (the file type could be others besides txt)
+
+
+
+
+
+to copy files you use
+
+" cp your1stFilename.txt theFileYouWantToCopyTheDirectoryTo.txt"
+
+
+
+to list all the files in a directory in your file explorer, you use
+
+"cd /"to get to home
+
+"ls" to show all the files in that space
+
+"cd FileName" to access that file
+
+"cd ~" to go back to home
+
+"cd --" or "cd -1" to go back once, "cd -x"to go back x number of times
+
+
+
+to see the content (what is written in the file) ,use
+
+"cat directory/FileName.File'sExtension"
+
+
+
+to delete a file, you use
+"rm FileName.Etension"
+
+
+
+
+
+to start editing a file you need to write 
+"vim FileName.txt"
+
+(inside of Vim, you can press ESC to enter default mode in Vim, and we use the arrow keys to navigate inside of vim)
+
+
+to quit from vim, you type
+hit ESC, then type ":q" then press Enter
+
+to force quit without saving the file from vim, you should
+hit ESC, then type ":q!" then press Enter
+
+to edit and write text in vim,	
+hit ESC, then type "i"
+
+to save the edited file, 
+press ESC, then type ":w", then hit Enter
+
+to save and exit the vim
+press ESC, then type ":wq", hit Enter
+
+
+inside of vim, what ever line you wanna edit, you can type
+":x"
+(x is the number of that specific line)
+
+
+
+
+
+
+Manual inside Linux
+man <command>: a detailed manual page
+example:  man ls 
+
+<command> --help : gives a brief description of the command in question
+example: ls --help
+
