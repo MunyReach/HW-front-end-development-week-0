@@ -42,6 +42,12 @@ function getCartTotalAmount() {
  * @param {*} productId  the product id to add
  */
 function addProductToCart(productId) {
+  const item = SHOPPING_CART.find(i=> i.id ===productId);
+  if(item){
+    item.quantity +=1;
+  }else{
+    SHOPPING_CART.push({ id: productId, quantity: 1});
+  }
   // Write your code here
 }
 
@@ -61,6 +67,14 @@ function addProductToCart(productId) {
  */
 function removeProductFromCart(productId) {
   // Write your code here
+  const itemIndex = SHOPPING_CART.findIndex(i => i.id === productId);
+  if(itemIndex !== -1){
+    if (SHOPPING_CART[itemIndex].quantity>1){
+      SHOPPING_CART[itemIndex].quantity -= 1;
+    }else{
+      SHOPPING_CART.splice(itemIndex, 1);
+    }
+  }
   
 }
 
